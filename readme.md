@@ -1,4 +1,4 @@
-Nette Database
+Nette Database. 
 ==============
 
 [![Downloads this Month](https://img.shields.io/packagist/dm/nette/database.svg)](https://packagist.org/packages/nette/database)
